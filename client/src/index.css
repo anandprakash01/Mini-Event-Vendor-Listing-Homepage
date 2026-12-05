@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #5e172f;
+  --color-maroon-dark: #460f22;
+  --color-cream: #faf6f0;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: #1f1f1f;
+}
+
+/* Hide scrollbar for horizontal slider */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
