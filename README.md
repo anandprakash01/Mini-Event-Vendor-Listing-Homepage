@@ -2,22 +2,35 @@
 
 A React and Express application for browsing event and wedding vendors. The homepage supports vendor-name search, category, event, and city filters, plus a featured-vendor strip. Vendor records are stored in MongoDB.
 
+## Live Demo
+
+- **Website:** [mini-event-vendor-listing-homepage.vercel.app](https://mini-event-vendor-listing-homepage.vercel.app/)
+- **API:** [mini-event-vendor-listing-homepage.onrender.com](https://mini-event-vendor-listing-homepage.onrender.com)
+
 ## Requirements
 
-- Node.js and npm
+- Node.js
+- Postman (To test the APIs)
 - A MongoDB instance, local or hosted
 
-## Setup
+## Installation
 
-### Server
+To run the project locally, follow these steps:
 
-In a terminal, open the `server` directory and install dependencies:
+1. **Clone the Repository:** `git clone https://github.com/anandprakash01/Mini-Event-Vendor-Listing-Homepage`.
 
-```powershell
-cd server
-npm install
-Copy-Item .env.example .env
-```
+2. **Backend/Server Setup:**
+   - Navigate to the project directory: `cd Mini-Event-Vendor-Listing-Homepage`.
+   - Create a .env file in the server directory and add your environment variables (such as MongoDB URI, JWT secret key, etc.)
+   - Install dependencies: `npm install`.
+
+3. **Frontend/Client Setup (React):**
+   - Navigate to client in the project directory: `cd Mini-Event-Vendor-Listing-Homepage/client`.
+   - Install dependencies: `npm install`.
+
+4. **Running the Application:**
+   - Start the backend/server: `npm start`.
+   - Start the frontend/client: `npm run dev`.
 
 Set the values in `server/.env`:
 
@@ -30,24 +43,6 @@ JWT_EXPIRE=7d
 ```
 
 `MONGO_URI` must point to a running MongoDB database. `JWT_SECRET_KEY` is required and must be at least 32 characters. `PORT` defaults to `5000` and `JWT_EXPIRE` defaults to `7d` if omitted.
-
-Start the API:
-
-```powershell
-npm run dev
-```
-
-The API is available at `http://localhost:5000` by default.
-
-### Client
-
-In a second terminal, install and start the Vite development server:
-
-```powershell
-cd client
-npm install
-npm run dev
-```
 
 Open the local URL printed by Vite (normally `http://localhost:5173`). The client calls `http://localhost:5000/api` by default. To use a different API base URL, create `client/.env` and set:
 
