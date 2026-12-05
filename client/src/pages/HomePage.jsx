@@ -7,7 +7,7 @@ import TopVendorsSlider from "../components/TopVendorsSlider";
 import VendorCard from "../components/VendorCard";
 import WhatsAppButton from "../components/WhatsAppButton";
 import Footer from "../components/Footer";
-import {fetchVendors, fetchFilterOptions} from "../services/vendorApi.js";
+import {fetchVendors, fetchFilterOptions} from "../services/vendorApi";
 
 const HomePage = () => {
   const [vendors, setVendors] = useState([]);
