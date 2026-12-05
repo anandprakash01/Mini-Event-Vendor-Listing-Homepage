@@ -19,18 +19,18 @@ To run the project locally, follow these steps:
 
 1. **Clone the Repository:** `git clone https://github.com/anandprakash01/Mini-Event-Vendor-Listing-Homepage`.
 
-2. **Backend/Server Setup:**
-   - Navigate to the project directory: `cd Mini-Event-Vendor-Listing-Homepage`.
+2. **Server Setup:**
+   - Navigate to the project directory: `cd Mini-Event-Vendor-Listing-Homepage/server`.
    - Create a .env file in the server directory and add your environment variables (such as MongoDB URI, JWT secret key, etc.)
    - Install dependencies: `npm install`.
 
-3. **Frontend/Client Setup (React):**
+3. **Client Setup (React):**
    - Navigate to client in the project directory: `cd Mini-Event-Vendor-Listing-Homepage/client`.
    - Install dependencies: `npm install`.
 
 4. **Running the Application:**
-   - Start the backend/server: `npm start`.
-   - Start the frontend/client: `npm run dev`.
+   - Start the server: `npm start`.
+   - Start the client: `npm run dev`.
 
 Set the values in `server/.env`:
 
